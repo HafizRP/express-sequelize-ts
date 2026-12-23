@@ -1,0 +1,4 @@
+
+# Ignored local files
+.env
+.env.test
